@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background: url(./image/clock2.jpg) no-repeat center center/cover;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+#add-task-container {
+  width: 350px;
+  padding: 20px 10px;
+  background: #f5feff;
+  border-radius: 1rem;
+  box-shadow: 0 0 5px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 20px;
+}
+input {
+  flex: 5;
+  margin-right: 10px;
+  border-radius: 1rem;
+  padding: 5px;
+  font-size: 1rem;
+}
+#add-task {
+  flex: 1;
+  font-size: 1.2rem;
+  padding: 5px;
+  border-radius: 1rem;
+  color: #0e2f76;
+  background: white;
+  border: 2px solid #0e2f76;
+  transition: 0.5s;
+}
+#add-task:hover {
+  background: #000428;
+  color: white;
+}
+.task.completed li {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 5px;
+  padding: 5px;
+  margin-bottom: 5px;
+  display: grid;
+  grid-template-columns: 200px 50px 50px;
+  justify-content: space-between;
+  align-items: center;
+  /* display: flex;
+  justify-content: space-between; */
+}
+.task li {
+  list-style: none;
+  flex: 4;
+  padding: 5px;
+  font-size: 1.3rem;
+  margin: 10px;
+}
+.task button {
+  flex: 1;
+  border-radius: 0.5rem;
+  background: white;
+  cursor: pointer;
+  height: 2rem;
+}
+.task .checkTask {
+  color: orange;
+  border: 2px solid orange;
+  font-size: 1.5rem;
+}
+.task .checkTask:hover {
+  background: orange;
+  color: white;
+}
+.task .deleteTask {
+  color: red;
+  border: 2px solid red;
+  font-size: 1.5rem;
+}
+.task .deleteTask:hover {
+  background: red;
+  color: white;
+}
